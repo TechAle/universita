@@ -1,7 +1,7 @@
 ---
 name: Pipeline di Continuous Integration per Sistemi Cyber-Fisici
 tagline: Validare il software di un treno, versione per versione
-description: Un posto solo per validare le versioni del software di un treno: eseguibili, test e tracciabilità verso i requisiti. Costruito durante uno stage con un partner industriale, è la mia tesi di laurea triennale.
+description: Un posto solo per validare le versioni del software di un treno, cioè eseguibili, test e tracciabilità verso i requisiti. Costruito durante uno stage con un partner industriale, è la mia tesi di laurea triennale.
 highlight: Stage industriale · tesi
 stack:
   - Python
