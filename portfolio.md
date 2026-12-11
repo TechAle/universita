@@ -12,6 +12,8 @@ languages: [Python, JavaScript]
 types: [backend, frontend, fullstack, devops, ci/cd]
 priority: 1
 status: finished
+start_date: 2026-06
+end_date: 2026-09
 ---
 
 ## Contesto
