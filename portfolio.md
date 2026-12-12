@@ -9,7 +9,7 @@ stack:
   - SQLite
   - JavaScript
 languages: [Python, JavaScript]
-types: [backend, frontend, fullstack, devops, ci/cd]
+types: [backend, frontend, fullstack, devops, ci/cd, concorrenza]
 priority: 1
 status: finished
 start_date: 2026-06
