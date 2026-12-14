@@ -1,20 +1,21 @@
 ---
 name: Pipeline di Continuous Integration per Sistemi Cyber-Fisici
 tagline: Validare il software di un treno, versione per versione
-description: Un posto solo per validare le versioni del software di un treno, cioè eseguibili, test e tracciabilità verso i requisiti. Costruito durante uno stage con un partner industriale, è la mia tesi di laurea triennale.
-highlight: Stage industriale · tesi
+description: Piattaforma per validare le versioni del software safety-critical di un treno, con artefatti, sequenze di test e tracciabilità verso i requisiti. Backend Python e FastAPI, database relazionale e concorrenza gestita a mano. Nata da uno stage industriale, è la mia tesi.
+highlight: Tracciabilità · asincrono · tesi
 stack:
-  - Python
-  - FastAPI
-  - SQLite
-  - JavaScript
-languages: [Python, JavaScript]
-types: [backend, frontend, fullstack, devops, ci/cd, concorrenza]
-priority: 1
+  linguaggi: [Python, JavaScript]
+  backend: [FastAPI, API]
+  database: [SQLite]
+  devops: [Docker]
+types: [backend, frontend, fullstack, devops, ci-cd, concorrenza]
+priority: 0
 status: finished
 start_date: 2026-06
 end_date: 2026-09
 ---
+
+Un posto solo per validare ogni versione del software di un treno, invece di cartelle e fogli di calcolo sparsi.
 
 ## Contesto
 
